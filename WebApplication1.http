@@ -1,0 +1,36 @@
+@WebApplication1_HostAddress = http://localhost:5297
+
+
+GET http://localhost:5297/api/books
+
+###
+GET {{WebApplication1_HostAddress}}/api/books
+
+###
+
+POST {{WebApplication1_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  //Book
+}
+
+###
+
+@id=0
+DELETE {{WebApplication1_HostAddress}}/api/books/{{id}}
+
+###
+
+GET {{WebApplication1_HostAddress}}/api/books/{{id}}
+
+###
+
+PUT {{WebApplication1_HostAddress}}/api/books/{{id}}
+Content-Type: application/json
+
+{
+  //Book
+}
+
+###
